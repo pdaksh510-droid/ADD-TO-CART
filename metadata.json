@@ -1,0 +1,6 @@
+{
+  "name": "SHOPNOVA — Next Generation Shopping Marketplace",
+  "description": "Discover More. Shop Smarter. Full-featured online shopping marketplace with curated products, smart search, secure checkout, order tracking, and admin analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
